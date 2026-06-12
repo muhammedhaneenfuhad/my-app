@@ -53,7 +53,7 @@ export default function Testimonials() {
   const activeReview = testimonialsData[activeIndex];
 
   return (
-    <section className="w-full max-w-5xl  py-12 ">
+    <section className="w-full max-w-5xl  py-4 md:py-12 ">
        <div className="absolute">
             <img src="\imgi_40_testimonial_bg.4566ce7c7ca0611d (2).png" />
           </div>

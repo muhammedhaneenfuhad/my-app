@@ -29,7 +29,7 @@ export default function ServicesSection() {
   {services.map((item, i) => (
     <div
       key={i}
-      className="relative h-52 w-[380px] rounded-4xl overflow-hidden shadow-md hover:shadow-xl transition group "
+      className="relative h-52 w-full rounded-4xl overflow-hidden shadow-md hover:shadow-xl transition group "
       style={{
         backgroundImage: `url(${item.img})`,
         backgroundSize: "cover",
